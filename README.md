@@ -1,6 +1,7 @@
-#Tableau Basics
+Tableau Basics
 
-###Trailhead Module Badges
+Trailhead Module Badges
+
 ![**Trailhead Evidence**][images/Trailhead Evidence.png]
 ###Tableau 
 ![**Tableau**](<images/Trailhead Evidence.png>)
